@@ -43,6 +43,7 @@
 #include "bs-events.h"
 #include "bs-icon.h"
 #include "bs-init.h"
+#include "bs-macros.h"
 #include "bs-page.h"
 #include "bs-page-item.h"
 #include "bs-profile.h"
