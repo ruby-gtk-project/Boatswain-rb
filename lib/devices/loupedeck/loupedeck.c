@@ -22,10 +22,16 @@
 #include <libpeas.h>
 
 #include "bs-utils-private.h"
+#include "bs-device-provider-private.h"
+#include "loupedeck-device-provider.h"
 
 G_MODULE_EXPORT void
 loupedeck_plugin_register_types (PeasObjectModule *module)
 {
   if (bs_is_emulating_devices ())
     return;
+
+  peas_object_module_register_extension_type (module,
+                                              BS_TYPE_DEVICE_PROVIDER,
+                                              LOUPEDECK_TYPE_DEVICE_PROVIDER);
 }
